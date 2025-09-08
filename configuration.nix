@@ -5,18 +5,25 @@
 { config, pkgs, ... }:
 
 {
-  imports =
-    [ # Include the results of the hardware scan.
-      ./hardware-configuration.nix
-      ./packages/packages.nix
-      ./services/services.nix
-      ./hardware-support/graphics.nix
-      ./desktop-environments/hyprland.nix
-      ./storage/storage.nix
-      ./packages/fonts.nix
-      ./security/security.nix
-    ];
-
+  imports =                                                                                            
+    [ # Include the results of the hardware scan.                                                      
+      # Hardware config:                                                                               
+      ./hardware-configuration.nix                                                                     
+      # Hardware support:                                                                              
+      ./hardware-support/nvidia.nix
+      ./hardware-support/graphics.nix                                                                  
+      # Storage:                                                                                       
+      ./storage/storage.nix                                                                            
+      # Security:                                                                                      
+      ./security/security.nix                                                                          
+      # Packages:                                                                                      
+      ./packages/fonts.nix                                                                             
+      ./packages/packages.nix                                                                          
+      # Services:                                                                                      
+      ./services/services.nix                                                                          
+      # Desktop Environments:                                                                          
+      ./desktop-environments/hyprland.nix                                                              
+    ];                
   # Enable experimental features:
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 

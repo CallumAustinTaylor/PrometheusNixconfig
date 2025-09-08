@@ -1,0 +1,16 @@
+# Build artifacts
+result
+result-*
+
+# Hardware configs (if you want them local only)
+hardware-configuration.nix
+
+# Backup files
+*.bak
+*~
+.#*
+
+# Editor temp files
+*.swp
+*.swo
+.*.tmp
