@@ -1,4 +1,4 @@
-{pkgs, ...}:
+{ pkgs, ... }:
 
 # Packages I need to remove:
 ## Calendar, contacts, weather, clocks, files, settings, calc, camera, console, connections, some more...
@@ -80,7 +80,10 @@
 	nmap
 
 	# Media
+	miniplayer
 	mpv
+	ncmpcpp
+	cmus
 	ffmpeg
 
 	# Networks
@@ -93,13 +96,13 @@
         unzip                                                                                
         gcc                                                                                  
         git                                                                                  
+	gh
         file                                                                                 
         firefox                                                                              
         virt-manager
 	fzf
 	btop
 	claude-code
-	/home/callum/.wallpaperscript/wallpaper.sh
 
         # Utilities
 	doas
