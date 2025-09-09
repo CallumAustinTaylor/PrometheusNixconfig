@@ -103,6 +103,8 @@
 	fzf
 	btop
 	claude-code
+	newsboat
+	freshrss
 
         # Utilities
 	doas
